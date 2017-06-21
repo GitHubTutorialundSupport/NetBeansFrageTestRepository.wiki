@@ -141,7 +141,52 @@ Bsp.:    https://www.gitignore.io/
 Man gibt alle Dateien an, die man nicht in seinem Repository haben möchte und die eingesetzte Entwicklungsumgebung (Eclipse, etc.) / Sprache (Java, etc.) oder das System (Windows, etc.). Daraus erstellt die Webseite automatisch eine .gitignore Datei.
 
 Z.B. will man die automatisch erstellten Metadaten einer Entwicklungsumgebung nicht committen, findet diese aber nicht so leicht in dem Dateiverzeichnis. Hier kann man sich diese Dateien einfach von gitignore.io in eine .gitignore Datei schreiben lassen, diese kommt in das Root Verzeichnis des Projektes und muss anschließend in das Repository committed werden.   
+   
+## 5. Prüfen und zusammenführen von Quellcode
 
+**CLI (Command-Line Interface) vs GUI(Graphical User Interface)**
+
+![GUIvsCLI](http://i.imgur.com/0z8NsjS.png)
+
+### Einfach gesagt: 
+Wenn man nicht sehr tief in die Materie von GitHub eindringen will und mit der GUI zufrieden ist, demnach alle persönlich benötigten Funktionen abdecken kann, so spricht wenig gegen die Nutzung des GitHub Desktop Clients.
+
+### Allerdings bietet das CLI einige Vorteile
+- Unabhängig von Repositories (egal ob: github, bitbucket oder andere git services)
+- mehr Funktionen
+
+### Basic Commands:
+- status
+- add
+- commit
+- push
+- pull
+
+### Vorgehensweise
+Zum Starten sollte man zB. Die Git Shell öffnen und den ersten Command in die Zeile eintragen.
+Dazu wäre der erste Befehl  **ls** (möglich ist auch pwd) um sich den aktuellen Pfad anzeigen zu lassen. Dies ist der Pfad in dem euer Repository lokal gespeichert wird. Um in einen Ordner tiefer zu gelangen (zB Ordner documents) gibt man ein **cd documents**. Um einen Ordner höher zu gelangen "**cd ..**" 
+
+Der nächste Schritt ist nun das Repository das man haben möchte von GitHub.com zu clonen. Dazu benötigt man die URL des Repositories und folgenden Befehl: **git clone “URL”**
+Beispiel: git clone “https://github.com/ibae/ILP2017”
+
+Danach kann der Code im Projekt zB über Eclipse oder Netbeans modifiziert werden. Über **git status** kann nun eingesehen werden, dass ein untracked file existiert. Dieses muss über **git add filename** oder **git add -A** (für alle Dateien im Ordner) geaddet werden. Ein weiterer Check mit **git status** zeigt nun an, dass ein neues modified file zum committen bereit steht. 
+
+Über **git commit -m “Text”** werden die changes committed und sind nun lokal gespeichert und versioniert. Mit dem Befehl **git push** werden die changes auf GitHub.com synchronisiert und sind nun von allen anderen Mitglieder einsehbar.
+
+**Die Vorgehensweise mit Bildern erklärt**
+Ordnerstruktur anzeigen lassen
+![Bild 1](http://i.imgur.com/mW7p5vE.png)
+über cd "Ordnername" in den richtigen Ordner gehen
+und nochmals die Ordnerstruktur überprüfen
+![Bild 2](http://i.imgur.com/RqBUcCs.png)
+Git status: Liste der untracked files anzeigen
+![Bild 3](http://i.imgur.com/WjcvCMp.png)
+git add -A: Alles in diesem vorhandenen untracked files dem commit hinzufügen
+![Bild 4](http://i.imgur.com/wWFPwhp.png)
+git commit: Es wird automatisch der Editor geöffnet! Hier den Kommentar zum Change eintragen und anschließend speichern & schließen
+![Bild 5](http://i.imgur.com/09XIyj3.png)
+![Bild 6](http://i.imgur.com/kkiWQFG.png)
+abschließend mit git push den commit mit Github synchronisieren.
 
 
 
@@ -170,8 +215,6 @@ Z.B. will man die automatisch erstellten Metadaten einer Entwicklungsumgebung ni
 
 
 
-
-## CLI vs GUI - Einführung in die Kommandozeile
 
 CLI (Command-Line Interface) vs GUI(Graphical User Interface)
 
