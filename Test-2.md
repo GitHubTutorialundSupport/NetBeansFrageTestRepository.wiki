@@ -8,7 +8,7 @@
 
 
 ## Inhaltsverzeichnis
-1. [Einleitung](https://github.com/ibae/ILP2017/wiki/GitHub-Tutorial-und-Support#einleitung)  
+1. [Einleitung]()  
 2. [Warum man sich mit GitHub auseinandersetzen sollte]()  
 3. [Aufgabenplanung und Dokumentation]()  
 3.1 [Kanban Prinzip]()  
