@@ -38,7 +38,7 @@ Im Fragenpool nehmen wir die von euch gestellten Fragen auf und beantworten dies
 Zum Einstieg in GitHub haben wir euch ein Wörterbuch mit den gängigen GitHub Begriffen zusammengestellt.  
   
 
-## 2. Warum man sich mit Github auseinander setzen sollte
+## 2. Warum man sich mit GitHub auseinander setzen sollte
 
 Wer sich heutzutage im Berufsfeld IT bewegt wird zwangsweise mit der Plattform Github und den darauf aufbauenden Diensten konfrontiert werden. Das Unternehmen, das sich zu Zeiten der Gründung im Jahr 2008 noch „Logical Awesome“ nannte, hat sich im letzten Jahrzehnt zu einem Standard in der IT entwickelt, der mit großem Abstand zur Konkurrenz steht.
 
