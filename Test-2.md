@@ -30,21 +30,15 @@
   
 
 
-12. [Fragen von Kommilitonen](https://github.com/ibae/ILP2017/wiki/GitHub-Tutorial-und-Support#fragen-von-kommilitonen)  
-12.1 [Wie fügt man Bilder in eine Wiki-Page ein?](https://github.com/ibae/ILP2017/wiki/GitHub-Tutorial-und-Support#wie-f%C3%BCgt-man-bilder-in-eine-wiki-page-ein)  
-12.2 [Wie bringt man das Projekt in das Repository von github (Netbeans)?](https://github.com/ibae/ILP2017/wiki/GitHub-Tutorial-und-Support#wie-bringt-man-das-projekt-in-das-repository-von-github-netbeans)  
-12.3 [Alternative (einfache) Möglichkeit zum hochladen des Source Code mit GitHub Desktop Client](https://github.com/ibae/ILP2017/wiki/GitHub-Tutorial-und-Support#alternative-einfache-m%C3%B6glichkeit-zum-hochladen-des-source-code-mit-github-desktop-client)
-
-
   
 ---
-## Einleitung:
+## 1. Einleitung:
 In diesem Wiki findet ihr allerlei Informationen zur allgemeinen Verwendung von GItHub und Hilfestellungen für die erfolgreiche Bearbeitung des Semesterprojekts. Dieses Wiki werden wir im Laufe des Semesters kontinuierlich erweitern und unserem Empfinden nach sinnvolle Themen einbauen. Bei konkreten Fragen oder Vorschlägen zum Inhalt des Wikis könnt ihr euch gerne an uns wenden, damit wir die entsprechenden Themen für euch aufbereiten können.
 Im Fragenpool nehmen wir die von euch gestellten Fragen auf und beantworten diese.
 Zum Einstieg in GitHub haben wir euch ein Wörterbuch mit den gängigen GitHub Begriffen zusammengestellt.  
   
 
-## Warum man sich mit Github auseinander setzen sollte
+## 2. Warum man sich mit Github auseinander setzen sollte
 
 Wer sich heutzutage im Berufsfeld IT bewegt wird zwangsweise mit der Plattform Github und den darauf aufbauenden Diensten konfrontiert werden. Das Unternehmen, das sich zu Zeiten der Gründung im Jahr 2008 noch „Logical Awesome“ nannte, hat sich im letzten Jahrzehnt zu einem Standard in der IT entwickelt, der mit großem Abstand zur Konkurrenz steht.
 
@@ -55,7 +49,66 @@ _Google Trends – Interesse am Begriff „Github“ 2004 - 2017_
 
 Wenn man sich die erst kürzlich veröffentlichte Zahl von 21 Millionen monatlich aktiven Usern anschaut, wird einem der Stellenwert dieser Plattform bewusst. Zudem schätzen Studien die Anzahl der professionellen Entwickler weltweit auf einen ähnlich hohen Wert. Das bedeutet natürlich nicht dass jeder professioneller Entwickler mit Github arbeitet, allerdings ist es ein sehr starkes Indiz für die überaus große Marktrolle von GitHub in der IT-Branche. Somit ist davon auszugehen, dass diese Plattform einem Großteil der Entwickler bekannt sein sollte und aufgrund der Popularität einen großen Mehrwert für Firmen und Entwickler bietet. 
 
-Es ist heutzutage also sehr bedeutend dieses Tool frühzeitig zu erlenen bzw. mindestens zu verstehen welche Möglichkeiten der freie Codehostingdienst GitHub dem Anwender bringt. Zudem sollte man sich mit der Bedienung vertraut machen, um zu verstehen welche Vorteile sich daraus für die kooperative Software Entwicklung ergeben können. 
+Es ist heutzutage also sehr bedeutend dieses Tool frühzeitig zu erlenen bzw. mindestens zu verstehen welche Möglichkeiten der freie Codehostingdienst GitHub dem Anwender bringt. Zudem sollte man sich mit der Bedienung vertraut machen, um zu verstehen welche Vorteile sich daraus für die kooperative Software Entwicklung ergeben können.   
+   
+## 3. Aufgabenplanung und Dokumentation   
+### 3.1 Kanban Prinzip
+Kanban ist eine Methode der Prozessoptimierung. Ziel ist es die Durchlaufzeiten zu verkürzen, die Qualität zu erhöhen und allgemeine kontinuierliche Verbesserung zu erreichen.
+Die Anzahl paralleler Arbeit soll begrenzt werden und Probleme (Engpässe) sollen somit schnell sichtbar gemacht werden.
+Veränderungen in Kanban erfolgen evolutionär, also in kleinen Schritten.
+
+**1. Schritt - Wertschöpfungsprozess visualisieren**  
+Wertschöpfungsprozess so visualisieren, wie er aktuell besteht. Dies geschieht für jeden sichtbar auf z.B. einem White-Board. Unterteilungen können nach Wahl vorgenommen werden. Es könnte zum Beispiel nach Anforderungsdefinition, Analyse, Entwicklung, Dokumentation, Test und Inbetriebnahme unterteilt werden.
+Verschiedene Anforderungen werden festgehalten und durchlaufen nun die unterschiedlichen Schritte des Prozesses. Diese sogenannten Tickets wandern mit der Zeit von links nach rechts über das Kanban Board. Dadurch lässt sich erkennen, welche Tickets sich nicht bewegen, also wo sich Engpässe befinden.
+
+**2.  Schritt - Pull-Prinzip**  
+Das Pull-Prinzip wird etabliert. Die Menge an paralleler Arbeit wird begrenzt. D.h. Tickets dürfen nicht an nachgelagerte Prozessschritte übergeben werden, sondern müssen aus den vorgelagerten Stationen gezogen werden. Tickets dürfen nur gezogen werden, wenn vorher bestehende Tickets abgearbeitet wurden. Der Work in Progress sollte an jedem Prozessschritt stets konstant bleiben, somit wird gewährleistet,  dass alte Aufgaben erledigt werden, bevor mit neuen begonnen wird.
+
+**3. Schritt - Kontinuierliche Verbesserung**  
+Tägliche Stand-Up Meetings des Teams zur Beobachtung des Boards. In größeren Zeitabschnitten werden mit dem Management Retroperspektive durchgeführt und Verbesserungsmaßnahmen reflektiert.  
+![Kanban](http://kanbanblog.com/explained/image/kanban-board-2.png)
+###### Quelle: http://kanbanblog.com/explained/image/kanban-board-2.png   
+   
+### 3.2 Scrum
+Scrum ist ein Vorgehensmodell des Projektmanagements. Es gibt drei verschiedene Rollen: Product-Owner, Scrum-Master und das Team.
+Der **Product-Owner** stellt den Auftraggeber da. Er gibt die fachlichen Anforderungen die umgesetzt werden sollen vor und priorisiert diese.
+Der **Scrum-Master** koordiniert das Team und ist für das Prozessmanagement verantwortlich. Er bildet quasi die Brücke zwischen dem Team und dem Product-Owner.
+Das **Team** ist eine heterogene Gruppe ohne starre hierarchische Strukturen. Jeder hat seine individuellen Aufgaben, ist jedoch interdisziplinär ausgebildet und kann somit Aufgaben auch übernehmen.
+
+Im ersten Schritt müssen die Anforderungen an das Produkt definiert und priorisiert werden. Diese Requirements werden in einer Liste, dem sogenannten **Product-Backlog** festgehalten.
+Das **Product-Backlog** ist nicht starr, d.h. die Requirements können neu priorisiert werden und die Anforderungen können angepasst werden. Dies geschieht alles durch den Product-Owner. Aus dem Product-Backlog wird ein definiertes Arbeitspaket entnommen und in kleinere Tasks runtergebrochen. Somit entsteht der **Sprint-Backlog**.
+Im Sprint-Backlog sind alle Aufgaben enthalten, die im nächsten Sprint erfüllt werden sollen.   
+Ein Sprint kann zwischen 1-4 Wochen dauern. Das Team arbeitet ohne externe Störungen, d.h. während des Sprints kann der Product-Owner nicht in den Prozess eingreifen. Jeden Tag kommt es zu einem **Daily-Scrum** Meeting, in welchem das Team 15 Minuten darüber diskutiert, was getan werden muss, welche Probleme auftreten und wie weiter vorgegangen werden soll.  
+Am Ende jedes Sprints präsentiert das Team in einem **Sprint-Review** dem Product-Owner den Fortschritt des Projekts. Es kommt ebenfalls zu einer **Sprint-Retroperspektive**, in welcher reflektiert wird, was aus dem abgeschlossenen Sprint gelernt wurde und was verbessert werden kann.  
+Diese Sprints werden nun so oft wiederholt, bis der Product-Owner mit dem Ergebnis zufrieden ist.
+
+![Scrum](http://i.imgur.com/iYomor5.png)
+######  Quelle: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Scrum_process-de.svg/2000px-Scrum_process-de.svg.png   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Grundlegende Begriffe der Benutzeroberfläche:
 
@@ -84,40 +137,7 @@ Es ist heutzutage also sehr bedeutend dieses Tool frühzeitig zu erlenen bzw. mi
   
 
 
-## Kanban Prinzip
-Kanban ist eine Methode der Prozessoptimierung. Ziel ist es die Durchlaufzeiten zu verkürzen, die Qualität zu erhöhen und allgemeine kontinuierliche Verbesserung zu erreichen.
-Die Anzahl paralleler Arbeit soll begrenzt werden und Probleme (Engpässe) sollen somit schnell sichtbar gemacht werden.
-Veränderungen in Kanban erfolgen evolutionär, also in kleinen Schritten.
 
-**1. Schritt - Wertschöpfungsprozess visualisieren**  
-Wertschöpfungsprozess so visualisieren, wie er aktuell besteht. Dies geschieht für jeden sichtbar auf z.B. einem White-Board. Unterteilungen können nach Wahl vorgenommen werden. Es könnte zum Beispiel nach Anforderungsdefinition, Analyse, Entwicklung, Dokumentation, Test und Inbetriebnahme unterteilt werden.
-Verschiedene Anforderungen werden festgehalten und durchlaufen nun die unterschiedlichen Schritte des Prozesses. Diese sogenannten Tickets wandern mit der Zeit von links nach rechts über das Kanban Board. Dadurch lässt sich erkennen, welche Tickets sich nicht bewegen, also wo sich Engpässe befinden.
-
-**2.  Schritt - Pull-Prinzip**  
-Das Pull-Prinzip wird etabliert. Die Menge an paralleler Arbeit wird begrenzt. D.h. Tickets dürfen nicht an nachgelagerte Prozessschritte übergeben werden, sondern müssen aus den vorgelagerten Stationen gezogen werden. Tickets dürfen nur gezogen werden, wenn vorher bestehende Tickets abgearbeitet wurden. Der Work in Progress sollte an jedem Prozessschritt stets konstant bleiben, somit wird gewährleistet,  dass alte Aufgaben erledigt werden, bevor mit neuen begonnen wird.
-
-**3. Schritt - Kontinuierliche Verbesserung**  
-Tägliche Stand-Up Meetings des Teams zur Beobachtung des Boards. In größeren Zeitabschnitten werden mit dem Management Retroperspektive durchgeführt und Verbesserungsmaßnahmen reflektiert.  
-![Kanban](http://kanbanblog.com/explained/image/kanban-board-2.png)
-###### Quelle: http://kanbanblog.com/explained/image/kanban-board-2.png
-
-
-
-## Scrum
-Scrum ist ein Vorgehensmodell des Projektmanagements. Es gibt drei verschiedene Rollen: Product-Owner, Scrum-Master und das Team.
-Der **Product-Owner** stellt den Auftraggeber da. Er gibt die fachlichen Anforderungen die umgesetzt werden sollen vor und priorisiert diese.
-Der **Scrum-Master** koordiniert das Team und ist für das Prozessmanagement verantwortlich. Er bildet quasi die Brücke zwischen dem Team und dem Product-Owner.
-Das **Team** ist eine heterogene Gruppe ohne starre hierarchische Strukturen. Jeder hat seine individuellen Aufgaben, ist jedoch interdisziplinär ausgebildet und kann somit Aufgaben auch übernehmen.
-
-Im ersten Schritt müssen die Anforderungen an das Produkt definiert und priorisiert werden. Diese Requirements werden in einer Liste, dem sogenannten **Product-Backlog** festgehalten.
-Das **Product-Backlog** ist nicht starr, d.h. die Requirements können neu priorisiert werden und die Anforderungen können angepasst werden. Dies geschieht alles durch den Product-Owner. Aus dem Product-Backlog wird ein definiertes Arbeitspaket entnommen und in kleinere Tasks runtergebrochen. Somit entsteht der **Sprint-Backlog**.
-Im Sprint-Backlog sind alle Aufgaben enthalten, die im nächsten Sprint erfüllt werden sollen.   
-Ein Sprint kann zwischen 1-4 Wochen dauern. Das Team arbeitet ohne externe Störungen, d.h. während des Sprints kann der Product-Owner nicht in den Prozess eingreifen. Jeden Tag kommt es zu einem **Daily-Scrum** Meeting, in welchem das Team 15 Minuten darüber diskutiert, was getan werden muss, welche Probleme auftreten und wie weiter vorgegangen werden soll.  
-Am Ende jedes Sprints präsentiert das Team in einem **Sprint-Review** dem Product-Owner den Fortschritt des Projekts. Es kommt ebenfalls zu einer **Sprint-Retroperspektive**, in welcher reflektiert wird, was aus dem abgeschlossenen Sprint gelernt wurde und was verbessert werden kann.  
-Diese Sprints werden nun so oft wiederholt, bis der Product-Owner mit dem Ergebnis zufrieden ist.
-
-![Scrum](http://i.imgur.com/iYomor5.png)
-######  Quelle: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Scrum_process-de.svg/2000px-Scrum_process-de.svg.png   
 
 
 ## CLI vs GUI - Einführung in die Kommandozeile
