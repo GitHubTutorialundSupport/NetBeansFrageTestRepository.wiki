@@ -32,7 +32,7 @@
 
   
 ---
-## 1. Einleitung:
+## 1. Einleitung
 In diesem Wiki findet ihr allerlei Informationen zur allgemeinen Verwendung von GItHub und Hilfestellungen für die erfolgreiche Bearbeitung des Semesterprojekts. Dieses Wiki werden wir im Laufe des Semesters kontinuierlich erweitern und unserem Empfinden nach sinnvolle Themen einbauen. Bei konkreten Fragen oder Vorschlägen zum Inhalt des Wikis könnt ihr euch gerne an uns wenden, damit wir die entsprechenden Themen für euch aufbereiten können.
 Im Fragenpool nehmen wir die von euch gestellten Fragen auf und beantworten diese.
 Zum Einstieg in GitHub haben wir euch ein Wörterbuch mit den gängigen GitHub Begriffen zusammengestellt.  
