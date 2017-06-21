@@ -87,7 +87,6 @@ Diese Sprints werden nun so oft wiederholt, bis der Product-Owner mit dem Ergebn
    
 ## 4. Arbeiten mit GitHub
 ### 4.1 Grundlegende Begriffe der Benutzeroberfläche:
-
 **Repository:** Englisches Wort für Behälter/Lager, hier werden die Software-Projekte gespeichert und organisiert.  
  
 **Watch:**  Aktiviert Benachrichtigungen für Änderungen/Events im ausgewählten Repository.
@@ -143,7 +142,6 @@ Man gibt alle Dateien an, die man nicht in seinem Repository haben möchte und d
 Z.B. will man die automatisch erstellten Metadaten einer Entwicklungsumgebung nicht committen, findet diese aber nicht so leicht in dem Dateiverzeichnis. Hier kann man sich diese Dateien einfach von gitignore.io in eine .gitignore Datei schreiben lassen, diese kommt in das Root Verzeichnis des Projektes und muss anschließend in das Repository committed werden.   
    
 ## 5. Prüfen und zusammenführen von Quellcode
-
 **CLI (Command-Line Interface) vs GUI(Graphical User Interface)**
 
 ![GUIvsCLI](http://i.imgur.com/0z8NsjS.png)
@@ -221,11 +219,63 @@ Abschließend klickt man auf Publish Release um den Release zu veröffentlichen,
   
 ![](http://i.imgur.com/MZKVFCD.jpg)   
      
+## 7. Umgang mit Fehlern   
+Das Hervorheben und Dokumentieren von im Projekt gefundenen Fehlern ist ein wichtiger Prozess während der Entwicklung neuer Software. GitHub unterstützt uns hier mit dem issue-Feature, das Mitgliedern einen einfachen Weg für die Fehlermeldung zur Verfügung stellt. Gleichzeitig werden alle eingesendeten Meldungen übersichtlich in „bereits gelöst“ und „noch offen“ sortiert.   
 
+Voraussetzung hier ist ein angemeldeter GitHub-Account und ein Repository mit aktiviertem issue-Feature:   
+1. In der Menüleiste des Repositories den issues-Reiter auswählen.
+2. Rechts oben auf den „New issue“-Button klicken.
+![issues 01](http://i.imgur.com/ES9mDSV.png)   
+3. Titel und Beschreibung des Fehlers eingeben. Es können auch Dateien per drag&drop beigefügt werden, um beispielsweise Screenshots anzuhängen.
+4. Zusätzlich kann die Fehlermeldung spezifischen Mitgliedern des Repositories zugeteilt werden. Außerdem kann man ein Label setzen und sogar ein Project-Board zuordnen.
+5. Abgeschickt wird die fertige Meldung mit einem Klick auf „Submit new issue“.   
+![issues 02](http://i.imgur.com/wT01zEp.png)   
+Behobene Fehler können dann von berechtigten Usern wieder geschlossen werden, damit alle Beteiligten wissen, dass er behoben wurde.   
+Das Feature kann allerdings auch als eine Art „to-do“ Liste verwendet werden, indem man noch zu erledigende Sachverhalte, Tasks oder Prozessschritte als issue öffnet und sie nach erfolgreicher Bearbeitung wieder schließt.   
+     
+## 8. Überprüfen der Aktivitäten eins Projekts   
+Um während der Bearbeitung von, unter Umständen sehr großen, open Source Projekten auch den Überblick zu bewahren, welcher User **was** genau, **wie viel** und zu **welchem Zeitpunkt** beigetragen hat, stellt uns GitHub eine Reihe von nützlichen Analyse-Tools zur Verfügung.    
+Nachdem man in der Menüleiste des gewünschten Repository den **insights**-Reiter auswählt, erhält man Zugriff auf das **Pulse**- und **Graphs**-feature.    
+![insights 01](http://i.imgur.com/1iv8Kxt.png)   
+Über **Pulse** erhält man eine generelle Übersicht der aufgetretenen Aktivitäten in einem Zeitintervall. Hierbei hat man die Wahl zwischen den letzten 24 Stunden, 3 Tagen, einer Woche oder einem Monat.   
+Es werden die durchgeführten und beantragten Pull-Requests angezeigt, sowie offene und bereits geschlossene issues-Meldungen. Die commits werden graphisch durch den Einsatz von einem Säulendiagramm dargestellt und darunter findet man eine Timeline, die oben genannte Aktivitäten noch einmal chronologisch abbildet.   
+![insights 02](http://i.imgur.com/rrd11qt.png)   
+Im **Graphs**-feature kann man die Aktivitäten dann noch etwas detaillierter analysieren. Hier gibt es eine Vielzahl an extra Reitern, beispielsweise **Code frequency**, Besucher-**Traffic** des Repository oder eine **Punch card** Darstellung, die Commits über Wochentage hinweg mit dazugehöriger Uhrzeit übersichtlich darstellt.    
+![graphs](http://i.imgur.com/YLqtPx2.png)   
 
+## 9. Aufgabenplanung und Dokumentation   
+### 9.1 Wie fügt man Bilder in eine Wiki-Page ein?  
+Beim Bearbeiten der Wiki-Page auf das Bild-Symbol der Toolbar klicken und die URL-Adresse einfügen.
+Falls das zu verwendende Bild noch nicht online ist, sondern sich noch lokal auf eurem PC befindet, könnt ihr es vorher über Seiten wie z.B. [imgur](http://imgur.com/upload) uploaden.  
+Alternativ könnt ihr die Bilder auch in ein GitHub-Repository stellen und dann diese URL verwenden.
 
+![Text für Suchmaschinen](http://i.imgur.com/zpltWeI.png)  
+--- 
+### 9.2 Wie bringt man das Projekt in das Repository von github (Netbeans)?   
+1. Die URL des Ziel-Repository kopieren.  
+2. Rechtsklick auf das NetBeans-Projekt das hochgeladen werden soll und “Versioning - Initialize Git Repository” auswählen, um den Pfad für ein lokales Repository anzulegen.   
+3. Noch einmal Rechtsklick und “Git - Commit” auswählen, um den Projekt-Code in das soeben angelegte lokale Repository zu pushen.  
+4. Ein drittes Mal Rechtsklick auf das Projekt, “Git - Remote - Push”. Dann “Specify Git Repository Location” auswählen und die vorher kopierte URL des online-Repository eingeben.  
+---
+### 9.3 Alternative (einfache) Möglichkeit zum hochladen des Source Code mit GitHub Desktop Client   
+1. GitHub Desktop Client installieren
+2. Repository klonen über  
+	"<> Code" -< "Clone or download"
+	Lokal im gewünschten Ordner speichern von dem auch mit zB. Eclipse/NetBeans zugegriffen wird	
+	![CloneRepository](http://i.imgur.com/kbjwUbD.png)
+	
+3. Code schreiben auf beliebiger Platform  
+	Die Änderungen im Code werden automatisch vom GitHub Desktop Client erkannt
+	![Changes](http://i.imgur.com/CjqmSuk.png)
 
+4. GitHub Desktop Client  
+	Commit Änderungen, Kommentar hinzufügen
+	![Commit](http://i.imgur.com/gF6NdEm.png?1)
 
+5. Sync  
+![sync](http://i.imgur.com/9SqVmWe.png)
+	Daten werden mit GitHub synchronisiert und können nun von den anderen Gruppenmitgliedern eingesehen werden
+---
 
 
 
@@ -263,18 +313,7 @@ Diese Funktion gibt es nicht nur für Repository in GitHub, sondern auch innerha
    
    
 ## Fehler und Bugs melden
-Das Hervorheben und Dokumentieren von im Projekt gefundenen Fehlern ist ein wichtiger Prozess während der Entwicklung neuer Software. GitHub unterstützt uns hier mit dem issue-Feature, das Mitgliedern einen einfachen Weg für die Fehlermeldung zur Verfügung stellt. Gleichzeitig werden alle eingesendeten Meldungen übersichtlich in „bereits gelöst“ und „noch offen“ sortiert.   
 
-Voraussetzung hier ist ein angemeldeter GitHub-Account und ein Repository mit aktiviertem issue-Feature:   
-1. In der Menüleiste des Repositories den issues-Reiter auswählen.
-2. Rechts oben auf den „New issue“-Button klicken.
-![issues 01](http://i.imgur.com/ES9mDSV.png)   
-3. Titel und Beschreibung des Fehlers eingeben. Es können auch Dateien per drag&drop beigefügt werden, um beispielsweise Screenshots anzuhängen.
-4. Zusätzlich kann die Fehlermeldung spezifischen Mitgliedern des Repositories zugeteilt werden. Außerdem kann man ein Label setzen und sogar ein Project-Board zuordnen.
-5. Abgeschickt wird die fertige Meldung mit einem Klick auf „Submit new issue“.   
-![issues 02](http://i.imgur.com/wT01zEp.png)   
-Behobene Fehler können dann von berechtigten Usern wieder geschlossen werden, damit alle Beteiligten wissen, dass er behoben wurde.   
-Das Feature kann allerdings auch als eine Art „to-do“ Liste verwendet werden, indem man noch zu erledigende Sachverhalte, Tasks oder Prozessschritte als issue öffnet und sie nach erfolgreicher Bearbeitung wieder schließt.   
 
 ## Release Funktion in GitHub  
 Ab einem gewissen Zeitpunkt während des Projektes, möchte man den aktuellen Stand einer Software anderen Benutzern zur Verfügung stellen.   
@@ -287,14 +326,7 @@ Ein Release kann direkt aus dem Git-Repository heraus erzeugt werden. Zu jeder V
 **Ablauf in GitHub:**
 ## Überprüfen der Aktivität eines Projekts   
    
-Um während der Bearbeitung von, unter Umständen sehr großen, open Source Projekten auch den Überblick zu bewahren, welcher User **was** genau, **wie viel** und zu **welchem Zeitpunkt** beigetragen hat, stellt uns GitHub eine Reihe von nützlichen Analyse-Tools zur Verfügung.    
-Nachdem man in der Menüleiste des gewünschten Repository den **insights**-Reiter auswählt, erhält man Zugriff auf das **Pulse**- und **Graphs**-feature.    
-![insights 01](http://i.imgur.com/1iv8Kxt.png)   
-Über **Pulse** erhält man eine generelle Übersicht der aufgetretenen Aktivitäten in einem Zeitintervall. Hierbei hat man die Wahl zwischen den letzten 24 Stunden, 3 Tagen, einer Woche oder einem Monat.   
-Es werden die durchgeführten und beantragten Pull-Requests angezeigt, sowie offene und bereits geschlossene issues-Meldungen. Die commits werden graphisch durch den Einsatz von einem Säulendiagramm dargestellt und darunter findet man eine Timeline, die oben genannte Aktivitäten noch einmal chronologisch abbildet.   
-![insights 02](http://i.imgur.com/rrd11qt.png)   
-Im **Graphs**-feature kann man die Aktivitäten dann noch etwas detaillierter analysieren. Hier gibt es eine Vielzahl an extra Reitern, beispielsweise **Code frequency**, Besucher-**Traffic** des Repository oder eine **Punch card** Darstellung, die Commits über Wochentage hinweg mit dazugehöriger Uhrzeit übersichtlich darstellt.    
-![graphs](http://i.imgur.com/YLqtPx2.png)    
+ 
 
 
 
@@ -322,7 +354,7 @@ Alternativ könnt ihr die Bilder auch in ein GitHub-Repository stellen und dann 
 2. Rechtsklick auf das NetBeans-Projekt das hochgeladen werden soll und “Versioning - Initialize Git Repository” auswählen, um den Pfad für ein lokales Repository anzulegen.   
 3. Noch einmal Rechtsklick und “Git - Commit” auswählen, um den Projekt-Code in das soeben angelegte lokale Repository zu pushen.  
 4. Ein drittes Mal Rechtsklick auf das Projekt, “Git - Remote - Push”. Dann “Specify Git Repository Location” auswählen und die vorher kopierte URL des online-Repository eingeben.  
-
+---
 ### Alternative (einfache) Möglichkeit zum hochladen des Source Code mit GitHub Desktop Client
 1. GitHub Desktop Client installieren
 2. Repository klonen über  
