@@ -12,7 +12,7 @@
 2. [Warum man sich mit GitHub auseinandersetzen sollte]()  
 3. [Aufgabenplanung und Dokumentation]()  
 3.1 [Kanban Prinzip]()  
-3.2 [ScrumPrinzip]()  
+3.2 [Scrum Prinzip]()  
 3.3 [Project-Board]()  
 4. [Arbeiten mit GitHub]()  
 4.1 [Grundlegende Begriffe der Benutzeroberfläche]()  
@@ -69,7 +69,7 @@ Tägliche Stand-Up Meetings des Teams zur Beobachtung des Boards. In größeren 
 ![Kanban](http://kanbanblog.com/explained/image/kanban-board-2.png)
 ###### Quelle: http://kanbanblog.com/explained/image/kanban-board-2.png   
    
-### 3.2 Scrum
+### 3.2 Scrum Prinzip
 Scrum ist ein Vorgehensmodell des Projektmanagements. Es gibt drei verschiedene Rollen: Product-Owner, Scrum-Master und das Team.
 Der **Product-Owner** stellt den Auftraggeber da. Er gibt die fachlichen Anforderungen die umgesetzt werden sollen vor und priorisiert diese.
 Der **Scrum-Master** koordiniert das Team und ist für das Prozessmanagement verantwortlich. Er bildet quasi die Brücke zwischen dem Team und dem Product-Owner.
