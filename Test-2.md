@@ -85,6 +85,11 @@ Diese Sprints werden nun so oft wiederholt, bis der Product-Owner mit dem Ergebn
 ![Scrum](http://i.imgur.com/iYomor5.png)
 ######  Quelle: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Scrum_process-de.svg/2000px-Scrum_process-de.svg.png   
    
+### 3.3 Project-Board   
+Um die oben beschriebenen Vorgehensweisen auch sauber umsetzen zu können, verfügt jedes Repository über einen Projects-Reiter in der Menüleiste, in dem sich beliebig viele separate Boards anlegen lassen. Diese lassen sich über “Open” und “Closed” Tags in laufende und bereits abgeschlossene Projekte organisieren, um alles übersichtlich darzustellen und Chaos zu vermeiden.   
+Diese Funktion gibt es nicht nur für Repository in GitHub, sondern auch innerhalb von Organisationen.   
+![Project Board image](http://i.imgur.com/qX87i2A.png)   
+   
 ## 4. Arbeiten mit GitHub
 ### 4.1 Grundlegende Begriffe der Benutzeroberfläche:
 **Repository:** Englisches Wort für Behälter/Lager, hier werden die Software-Projekte gespeichert und organisiert.  
@@ -299,12 +304,6 @@ Alternativ könnt ihr die Bilder auch in ein GitHub-Repository stellen und dann 
 
 
 
-
-
-## Project-Board  
-Um die oben beschriebenen Vorgehensweisen auch sauber umsetzen zu können, verfügt jedes Repository über einen Projects-Reiter in der Menüleiste, in dem sich beliebig viele separate Boards anlegen lassen. Diese lassen sich über “Open” und “Closed” Tags in laufende und bereits abgeschlossene Projekte organisieren, um alles übersichtlich darzustellen und Chaos zu vermeiden.   
-Diese Funktion gibt es nicht nur für Repository in GitHub, sondern auch innerhalb von Organisationen.   
-![Project Board image](http://i.imgur.com/qX87i2A.png)   
 
 
 
