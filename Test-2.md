@@ -84,33 +84,9 @@ Diese Sprints werden nun so oft wiederholt, bis der Product-Owner mit dem Ergebn
 
 ![Scrum](http://i.imgur.com/iYomor5.png)
 ######  Quelle: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Scrum_process-de.svg/2000px-Scrum_process-de.svg.png   
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Grundlegende Begriffe der Benutzeroberfläche:
+   
+## 4. Arbeiten mit GitHub
+### 4.1 Grundlegende Begriffe der Benutzeroberfläche:
 
 **Repository:** Englisches Wort für Behälter/Lager, hier werden die Software-Projekte gespeichert und organisiert.  
  
@@ -134,6 +110,61 @@ Diese Sprints werden nun so oft wiederholt, bis der Product-Owner mit dem Ergebn
 **Wiki:** Im Wiki des Repositories befinden sich ausführliche Dokumentationen über das jeweilige Projekt und dessen Ziele. Hier können sowohl Informationen für Außenstehende als auch für Helfer ausgeschrieben sein, oder auch Anleitungen für die eigentliche Verwendung.
 
 **Pulse:** Das Pulse-Feature ist für die visuelle Darstellung von Aktivität im Repository zuständig. Hier sieht man wie viele Pull-Requests gestellt und angenommen wurden, sowie aufgetretene und beseitigte Issues.  
+
+### 4.2 Gitignore
+Es wird vermutlich einige Dateien im Projektverzeichnis geben, welche man nicht versionieren bzw. im Repository haben möchte. Darunter zum Beispiel automatisch generierte Dateien oder evtl. auch private Dateien, die man nicht veröffentlichen möchte. In solchen Fällen kann man in der Datei .gitignore alle Dateien oder Dateimuster angeben, die ignoriert werden sollen.
+
+_Beispiel:_   
+![](http://i.imgur.com/Lq7i6U3.jpg)
+
+
+Die erste Zeile weist Git dazu an, alle Dateien zu ignorieren, die mit einem .o oder .a enden (also Objekt- und Archiv-Dateien). Die zweite Zeile bewirkt dass alle Dateien ignoriert werden, die mit einer Tilde (~) enden. Viele Texteditoren speichern ihre temporären Dateien auf diese Weise.  
+Man kann hier außerdem Verzeichnisse wie log, tmp oder pid hinzufügen, automatisch erzeugte Dokumentationen und vieles mehr.
+
+_Folgende Regeln gelten für eine .gitignore Datei:_
+* Leere Zeilen oder Zeilen, die mit # beginnen, werden ignoriert
+* Standard glob Muster funktionieren
+* Man kann ein Muster mit einem Schrägstrich (/) abschließen, um ein Verzeichnis zu deklarieren
+* Man kann ein Muster ablehnen, indem man ein Ausrufezeichen (!) voranstellt 
+
+_Weiteres Beispiel für eine .gitignore Datei:_   
+![](http://i.imgur.com/rizQggQ.jpg)
+
+
+**gitignore.io**   
+Da das erstellen einer eigenen -gitignore Datei recht kompliziert und zeitaufwendig ist, gibt es hierfür schon einige Tools und Webseiten, die uns diesen Schritt erleichtern:   
+Bsp.:    https://www.gitignore.io/    
+
+![](http://i.imgur.com/v7wgI4N.jpg)
+
+
+Man gibt alle Dateien an, die man nicht in seinem Repository haben möchte und die eingesetzte Entwicklungsumgebung (Eclipse, etc.) / Sprache (Java, etc.) oder das System (Windows, etc.). Daraus erstellt die Webseite automatisch eine .gitignore Datei.
+
+Z.B. will man die automatisch erstellten Metadaten einer Entwicklungsumgebung nicht committen, findet diese aber nicht so leicht in dem Dateiverzeichnis. Hier kann man sich diese Dateien einfach von gitignore.io in eine .gitignore Datei schreiben lassen, diese kommt in das Root Verzeichnis des Projektes und muss anschließend in das Repository committed werden.   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   
 
 
@@ -194,36 +225,7 @@ Diese Funktion gibt es nicht nur für Repository in GitHub, sondern auch innerha
 
 
 
-## Gitignore
-Es wird vermutlich einige Dateien im Projektverzeichnis geben, welche man nicht versionieren bzw. im Repository haben möchte. Darunter zum Beispiel automatisch generierte Dateien oder evtl. auch private Dateien, die man nicht veröffentlichen möchte. In solchen Fällen kann man in der Datei .gitignore alle Dateien oder Dateimuster angeben, die ignoriert werden sollen.
 
-_Beispiel:_   
-![](http://i.imgur.com/Lq7i6U3.jpg)
-
-
-Die erste Zeile weist Git dazu an, alle Dateien zu ignorieren, die mit einem .o oder .a enden (also Objekt- und Archiv-Dateien). Die zweite Zeile bewirkt dass alle Dateien ignoriert werden, die mit einer Tilde (~) enden. Viele Texteditoren speichern ihre temporären Dateien auf diese Weise.  
-Man kann hier außerdem Verzeichnisse wie log, tmp oder pid hinzufügen, automatisch erzeugte Dokumentationen und vieles mehr.
-
-_Folgende Regeln gelten für eine .gitignore Datei:_
-* Leere Zeilen oder Zeilen, die mit # beginnen, werden ignoriert
-* Standard glob Muster funktionieren
-* Man kann ein Muster mit einem Schrägstrich (/) abschließen, um ein Verzeichnis zu deklarieren
-* Man kann ein Muster ablehnen, indem man ein Ausrufezeichen (!) voranstellt 
-
-_Weiteres Beispiel für eine .gitignore Datei:_   
-![](http://i.imgur.com/rizQggQ.jpg)
-
-
-**gitignore.io**   
-Da das erstellen einer eigenen -gitignore Datei recht kompliziert und zeitaufwendig ist, gibt es hierfür schon einige Tools und Webseiten, die uns diesen Schritt erleichtern:   
-Bsp.:    https://www.gitignore.io/    
-
-![](http://i.imgur.com/v7wgI4N.jpg)
-
-
-Man gibt alle Dateien an, die man nicht in seinem Repository haben möchte und die eingesetzte Entwicklungsumgebung (Eclipse, etc.) / Sprache (Java, etc.) oder das System (Windows, etc.). Daraus erstellt die Webseite automatisch eine .gitignore Datei.
-
-Z.B. will man die automatisch erstellten Metadaten einer Entwicklungsumgebung nicht committen, findet diese aber nicht so leicht in dem Dateiverzeichnis. Hier kann man sich diese Dateien einfach von gitignore.io in eine .gitignore Datei schreiben lassen, diese kommt in das Root Verzeichnis des Projektes und muss anschließend in das Repository committed werden.   
    
    
    
